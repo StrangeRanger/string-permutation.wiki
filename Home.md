@@ -10,10 +10,10 @@ Upon executing this program, you are offered two different methods of performing
 
 The program will only use the characters explicitly provided by the user; no more, no less. This means that if a user wants to find the permutations of the string `house`, the program will find all the permutations of that specific string.
 
-Equation used to find the total number of permutations:
+The equation used to find the total number of permutations:
 
-* $n!$
-* $n! \div (n-r)!$
+* n!
+* n!/(n-r)!
 
 For an example output of this, [click here](Option-1-Example.txt).
 
@@ -21,11 +21,11 @@ For an example output of this, [click here](Option-1-Example.txt).
 
 > Permutation with repetition
 
-The program will take the string provided provided by the user, then for each character, adds x number of that character to the string, where x is the length of the output string. This means that if the user wants to find the permutations of the string `house`, then chooses an output length of 5, the program will turn the string into `hhhhhooooouuuuussssseeeee`, then will begin to perform the permutations.
+The program will take the string provided by the user, then for each character, adds x number of that character to the string, where x is the length of the output string. This means that if the user wants to find the permutations of the string `house`, then chooses an output length of 5, the program will turn the string into `hhhhhooooouuuuussssseeeee`, then will begin to perform the permutations.
 
-Equation used to find the total number of permutations:
+The equation used to find the total number of permutations:
 
-* $n^r$
+* n^r
 
 For an example output of this, [click here](Option-2-Example.txt)
 
